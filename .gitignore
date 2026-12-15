@@ -1,0 +1,9 @@
+# Office の一時ファイル
+~$*
+# OS が作るファイル
+Thumbs.db
+desktop.ini
+.DS_Store
+# ツールの個人設定
+.claude/settings.local.json
+__pycache__/

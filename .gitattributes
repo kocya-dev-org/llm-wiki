@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+# 原本はハッシュで改訂を検知するため、改行コードを変換しない
+raw/** -text
+
+*.docx binary
+*.xlsx binary
+*.xls  binary
+*.pptx binary
+*.pdf  binary
